@@ -1,5 +1,9 @@
 # THE SATURDAY GLOBE — v5
 
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/sixthin016/news-image-20261128-v5/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/sixthin016/news-image-20261128-v5/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+
 One-page newspaper image of world news on **Saturday 28 November 2026**.
 1024×1024 PNG, Pillow generator, stdlib-only runner.
 
@@ -50,3 +54,7 @@ python3 -I main.py          # stdlib-only runner: copies + verifies entry.png
 - sha256 `719d7ff52b0f005b3872bf250ff4492ad4e9d5eb587e385a838d9b2ebe3ba5ef`
 - final y = 1006 (canvas 1024; 18 px spare)
 - stories 42 · regions 10 · fields 21 · scenes 13 · also 29 · numbers 6
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=wffmhs5a&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128) · AI agents build software for cash rewards</sub>
